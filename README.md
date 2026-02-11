@@ -1,5 +1,8 @@
 # Casbin pgx/pgxpool Adapter
 
+[![Go Report Card](https://goreportcard.com/badge/github.com/onlyin32bit/casbin-pgx-pgxpool-adapter)](https://goreportcard.com/report/github.com/onlyin32bit/casbin-pgx-pgxpool-adapter)
+[![Godoc](https://godoc.org/github.com/onlyin32bit/casbin-pgx-pgxpool-adapter?status.svg)](https://godoc.org/github.com/onlyin32bit/casbin-pgx-pgxpool-adapter)
+
 Casbin adapter for PostgreSQL using [pgx](https://github.com/jackc/pgx) v5 and `pgxpool`.
 This adapter is production-ready, supporting high-concurrency environments, custom configurations, contexts, and transactions.
 
