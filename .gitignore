@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.dll
+
+# Test artifacts
+cw_test.db
+test/data/
+
+# IDE
+.vscode/
+.idea/
+
+# Go
+go.sum
+vendor/
